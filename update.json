@@ -1,1 +1,7 @@
-{"name":"Bekir Alaca After Effects","version":"11.0.3","channel":"stable","download":"https://github.com/bekiralaca80-a11y/bekir-alaca-after-effects-panel/releases/latest/download/Bekir-Alaca-After-Effects-200-TOOLS-FINAL-11.0.2.zxp","notes":"200 araç ve otomatik güncelleme bildirimi."}
+{
+  "name": "Bekir Alaca After Effects",
+  "version": "11.0.3",
+  "channel": "stable",
+  "download": "https://github.com/bekiralaca80-a11y/bekir-alaca-after-effects-panel/releases/download/v11.0.3/Bekir-Alaca-After-Effects-200-TOOLS-FIXED-SIGNED-11.0.2.zxp",
+  "notes": "v11.0.3: 200 araç, kategori sekmeleri ve otomatik güncelleme bildirimi."
+}
